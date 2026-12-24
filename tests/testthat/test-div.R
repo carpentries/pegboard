@@ -206,3 +206,12 @@ test_that("a bare block quote will be left alone when converting to divs", {
 
 
 
+
+test_that("div fences longer than 80 colons can be closed", {
+  long_fence <- strrep(":", 100)
+  nodes <- c(paste(long_fence, "challenge"), long_fence)
+  expect_equal(pegboard:::find_div_pairs(nodes), c(1, 1))
+
+  nodes <- c("::: challenge", ":::")
+  expect_equal(pegboard:::find_div_pairs(nodes), c(1, 1))
+})
