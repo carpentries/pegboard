@@ -656,7 +656,7 @@ get_div_class <- function(div) {
 } 
 
 div_close_regex <- function() {
-  "(^ *?[<][/]div[>] *?\n?$|^[:]{3,80}$)"
+  "(^ *?[<][/]div[>] *?\n?$|^[:]{3,}$)"
 } 
 
 #' Make paired labels for opening and closing div tags

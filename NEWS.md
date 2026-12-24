@@ -1,3 +1,10 @@
+# pegboard (development version)
+
+## BUGFIX
+
+* Closing div fences are no longer capped at 80 colons, so divs opened with
+  longer fences can be closed with a matching fence. (@Vuap12, #128)
+
 # pegboard 0.8.0 (2026-11-16)
 
 ## MAINTENANCE
